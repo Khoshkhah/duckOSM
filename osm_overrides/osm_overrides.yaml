@@ -309,6 +309,10 @@ overrides:
   - osm_id: 755033491        # Fredsgatan - OSM highway=pedestrian, so it was in driving.private_edges
     tags: {highway: unclassified, oneway: "yes", "oneway:bicycle": "no"}
     note: "one-way east (the way is drawn west to east, 180929 -> 527259467): NVDB prohibited_direction_fwd=-1 on all its segments, drawn east to west (fetching-sweden-data norrmalm_traffic.duckdb, 2026-10-20). oneway:bicycle=no keeps the OSM state for cyclists (bicycle=yes, both ways) until Kaveh decides. A car road: Street View (Kaveh, 2026-10-20) shows Fredsgatan painted on the road with turn arrows for cars, Google 3D shows the whole street drivable; city tubes counted 200-400 veh/h (01182324: 406 veh/h, 2019; 01182425, 01182526, 01182691, 2017-2018). Class as its car neighbours Rödbodgatan, Malmtorgsgatan and Gustav Adolfs Torg"
+  # --- Stockholm, Norrmalm: Västra Järnvägsgatan is a pedestrian and cycle street (known_osm_issues #25) ---
+  - osm_id: 66723857         # Västra Järnvägsgatan, highway=service, no oneway tag: duckOSM made it a two-way car road
+    exclude_modes: [driving]
+    note: "not a car road: Street View (Kaveh, 2026-11-30) shows a wide pavement with people walking and cycling, no cars, lanes or road markings. In SonoFlow's one-shot model the balance put 129 veh/h on it (the flow of an uncounted Kungsbron piece). NVDB has it as unclassified, two-way, functional class 7 (the lowest here)"
   # --- Stockholm, Norrmalm: Tegelbacken after Rödbodtorget has 2 lanes (known_osm_issues #18) ---
   - osm_id: 27344331         # Tegelbacken, 52 m one-way, 180933 -> 12957251848 - no lanes tag (default 1)
     lanes: 2

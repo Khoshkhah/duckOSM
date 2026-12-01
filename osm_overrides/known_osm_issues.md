@@ -548,3 +548,19 @@ a2 and splits into its two lanes; lane 2 goes to a7.
 **Fix.** `turn_lanes_forward: "slight_left|slight_right"` in `osm_overrides.yaml` (lane 1 is the left lane). duckOSM's lane-split
 rule (`sumo._split_lone_lanes`) then feeds both of a2's lanes from lane 1. Upstream: tag `turn:lanes=slight_left|slight_right` on
 this way in OpenStreetMap.
+
+## 25. Stockholm, Västra Järnvägsgatan - not a car road
+
+| field | value |
+| --- | --- |
+| **Area** | Stockholm, Norrmalm (along the west side of the Central Station, north of Kungsbron) |
+| **OSM way** | `66723857` (`highway=service`, no `oneway` tag) |
+| **Status** | **CONFIRMED** by Kaveh in Street View (2026-11-30); override enabled |
+
+**Symptom.** duckOSM made the way a two-way car road. Street View shows a wide pavement with people walking and
+cycling, and no cars, lanes or road markings. In SonoFlow's one-shot model the junction balance at Kungsbron put
+129 veh/h on it: the flow of an uncounted piece of Kungsbron, because this way had the widest uncertainty there.
+NVDB has it as unclassified and two-way, functional road class 7 (the lowest class in the area).
+
+**Fix.** `exclude_modes: [driving]`: the way stays in the walking and cycling networks only.
+
