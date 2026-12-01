@@ -367,5 +367,5 @@ new_ways:
     source: nvdb:1049107,1049108,1049109,1049110
     nodes: [180929, [18.063835, 59.328511], [18.063846, 59.328529], [18.063853, 59.328556], [18.063849, 59.328571],
             [18.063839, 59.328613], [18.063710, 59.328759], [18.063580, 59.328889], [18.063567, 59.328902], 180933]
-    tags: {highway: tertiary, oneway: "yes", name: "Rödbodtorget"}
-    note: "NVDB branch B of Rödbodtorget (tertiary, prohibited_direction_bwd=-1: one-way north), 69 m. Starts at OSM node 180929 (12.8 m from the NVDB start), ends at OSM node 180933 (1.9 m from the NVDB end); the inner points are the NVDB vertices. Branch A (NVDB 3678311, 3929353, 3678312) is left out: it would cut Tegelbacken edge 4271686175640876552 (Kaveh, 2026-10-20)"
+    tags: {highway: tertiary, oneway: "yes", lanes: "2", name: "Rödbodtorget"}
+    note: "NVDB branch B of Rödbodtorget (tertiary, prohibited_direction_bwd=-1: one-way north), 69 m. Lanes 2: Street View (Kaveh, 2026-11-30). Starts at OSM node 180929 (12.8 m from the NVDB start), ends at OSM node 180933 (1.9 m from the NVDB end); the inner points are the NVDB vertices. Branch A (NVDB 3678311, 3929353, 3678312) is left out: it would cut Tegelbacken edge 4271686175640876552 (Kaveh, 2026-10-20)"
