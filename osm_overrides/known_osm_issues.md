@@ -453,6 +453,7 @@ Branch A (NVDB `3678311`, `3929353`, `3678312`) is left out. It would end at Teg
 and cut Tegelbacken edge `4271686175640876552`. Upstream: add Rödbodtorget in OpenStreetMap.
 
 **Lanes.** 2 lanes (`lanes: "2"` on the new way): Street View (Kaveh, 2026-11-30). Without the tag duckOSM gave it 1 lane.
+Tegelbacken after it (way `27344331`, 52 m, one-way, no `lanes` tag) has 2 lanes too: Street View (Kaveh, 2026-11-30), rule `lanes: 2`.
 
 ## 19. Stockholm, Malmtorgsgatan (north part) - one-way with 2 lanes, not two-way
 
