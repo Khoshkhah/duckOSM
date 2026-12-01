@@ -564,3 +564,18 @@ NVDB has it as unclassified and two-way, functional road class 7 (the lowest cla
 
 **Fix.** `exclude_modes: [driving]`: the way stays in the walking and cycling networks only.
 
+## 26. Stockholm, Sveavägen - surface carriageways with 2 lanes, tagged lanes=1
+
+| field | value |
+| --- | --- |
+| **Area** | Stockholm, Norrmalm (Sveavägen beside the tunnel opening, between Kungsgatan and Mäster Samuelsgatan) |
+| **OSM ways** | `623564886` (one-way north, 129 m) and `20151422` (one-way south, 77 m), both `highway=tertiary`, `lanes=1` |
+| **Status** | Seen in Street View by Claude (2026-12-01, at Kaveh's request); override enabled. Kaveh can confirm or undo |
+
+**Symptom.** Street View shows each carriageway with two lanes divided by a dashed line, a narrow strip at the
+right curb, and the tunnel trough behind a barrier. SonoFlow's counts on them (638 and 511 veh/h) are as high
+as the 2-lane secondary parts of Sveavägen; with 1 lane the tertiary class gave them 171 and 195.
+
+**Fix.** `lanes: 2` on both ways. The other 6 short tertiary ways of Sveavägen were not checked (one Street View
+picture showed the bridge of Mäster Samuelsgatan above, not the road).
+
