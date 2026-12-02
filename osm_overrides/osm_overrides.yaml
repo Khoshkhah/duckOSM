@@ -342,6 +342,42 @@ overrides:
   - osm_id: 569074663        # Mellangatan, 58 m tunnel (layer -1) - no oneway tag
     tags: {oneway: "yes", "oneway:bicycle": "no"}
     note: "one-way north (the way is drawn south to north, 5473717483 -> 5473717482): Street View (Kaveh, 2026-10-20); NVDB one-way north. It connects to no other car road in OSM"
+  # --- Vancouver: residential streets that OSM has as one-way, but the City network says two-way ---
+  # The evidence: the City street centreline (GDH/StreetCentreline, ONEWAY = No at that hundred block) and VanMap tube
+  # counts in the direction that OSM does not have. Found by sensor-matching tools/vanmap_oneway_conflicts.py (2026-12-01).
+  - osm_id: 36799386      # Ontario Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 1700 ONTARIO ST two-way, and VanMap counts traffic in the direction that OSM does not have (1700 ONTARIO ST/Northbound median 794 veh/day)"
+  - osm_id: 339062731     # York Avenue - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 2200 YORK AV two-way, and VanMap counts traffic in the direction that OSM does not have (2200 YORK AV/Westbound median 141 veh/day)"
+  - osm_id: 473345052     # East Boulevard - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 3800 EAST BOULEVARD two-way, and VanMap counts traffic in the direction that OSM does not have (3800 EAST BOULEVARD/Southbound median 41 veh/day)"
+  - osm_id: 477219538     # Comox Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 1100 COMOX ST two-way, and VanMap counts traffic in the direction that OSM does not have (1100 COMOX ST/Westbound median 118 veh/day)"
+  - osm_id: 513620257     # East Georgia Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 3000 E GEORGIA ST two-way, and VanMap counts traffic in the direction that OSM does not have (3000 E GEORGIA ST/Eastbound median 408 veh/day)"
+  - osm_id: 1116368531    # West 8th Avenue - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 1900 W 8TH AV two-way, and VanMap counts traffic in the direction that OSM does not have (1900 W 8TH AV/Westbound median 100 veh/day)"
+  - osm_id: 1203177693    # East Georgia Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 3100 E GEORGIA ST two-way, and VanMap counts traffic in the direction that OSM does not have (3100 E GEORGIA ST/Westbound median 540 veh/day)"
+  - osm_id: 1473450787    # Kitchener Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 3000 KITCHENER ST two-way, and VanMap counts traffic in the direction that OSM does not have (3000 KITCHENER ST/Westbound median 79 veh/day). Kaveh confirmed two-way (2026-12-02)."
+  - osm_id: 1218651783    # East 7th Avenue - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 500 E 7TH AV two-way; Street View (2025-06) shows parked cars facing east on the south side and west on the north side, and a traffic circle with a KEEP RIGHT sign at the east end; VanMap counts traffic eastbound"
+  - osm_id: 653681123     # East 10th Avenue - OSM oneway=yes
+    oneway: false
+    note: "two-way: the City network has 400 E 10TH AV two-way; Street View (2022-04) shows a yellow centre line to a centre island at the east end, one lane in each direction; VanMap counts traffic westbound"
+  - osm_id: 1478712182    # Graveley Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: Kaveh (2026-12-02), on the Vancouver sensor-matching dashboard (edge 567440360751455169)"
 
 
 
