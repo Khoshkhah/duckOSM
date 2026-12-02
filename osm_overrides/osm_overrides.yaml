@@ -378,6 +378,15 @@ overrides:
   - osm_id: 1478712182    # Graveley Street - OSM oneway=yes
     oneway: false
     note: "two-way: Kaveh (2026-12-02), on the Vancouver sensor-matching dashboard (edge 567440360751455169)"
+  - osm_id: 1316554047    # Alberta Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: Street View (Static API, 2026-12-02) shows no one-way or do-not-enter signs and cars parked facing both ways on the 2300 block; the City network and the DRA agree. Kaveh approved (2026-12-02)."
+  - osm_id: 1540718504    # Alberta Street - OSM oneway=yes
+    oneway: false
+    note: "two-way: Street View (Static API, 2026-12-02) shows no one-way or do-not-enter signs and cars parked facing both ways on the 2300 block; the City network and the DRA agree. Kaveh approved (2026-12-02)."
+  - osm_id: 706831744     # Canada Place - OSM oneway=yes (west)
+    oneway: false
+    note: "two-way: Street View (2024-07) on the 900 block shows one carriageway with a yellow centre line and cars in both directions; the City network says two-way and VanMap counts traffic in the missing direction. Kaveh approved (2026-12-02)."
 
 
 
