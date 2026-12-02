@@ -387,6 +387,18 @@ overrides:
   - osm_id: 706831744     # Canada Place - OSM oneway=yes (west)
     oneway: false
     note: "two-way: Street View (2024-07) on the 900 block shows one carriageway with a yellow centre line and cars in both directions; the City network says two-way and VanMap counts traffic in the missing direction. Kaveh approved (2026-12-02)."
+  - osm_id: 1212429968    # East Pender Street (3100 block) - OSM oneway=yes
+    oneway: false
+    note: "two-way: Street View 2025-07 shows parked cars facing their own travel direction on each side; the City network says two-way; VanMap counts 288 and 379 vehicles a day in the two directions (2019). Decided by Claude (Kaveh delegated Vancouver OSM fixes), 2026-12-02."
+  - osm_id: 10905034      # Beach Avenue (1200 block) - OSM two-way
+    oneway: true
+    note: "one-way westbound (the way is drawn westbound): a 'no entry, except bicycles' sign for the eastbound direction (Street View 2024-08); the 2023 midblock count has 21-31 vehicles a day eastbound against 2,161-2,394 westbound. Decided by Claude, 2026-12-02."
+  - osm_id: 1249184750    # West 1st Avenue south carriageway - OSM access=no
+    tags: {access: "yes"}
+    note: "open to cars: the 2022 midblock count at 100 W 1st Av has 979 vehicles a day eastbound on this carriageway, and Street View 2024-07 shows a car driving east on it. Decided by Claude, 2026-12-02."
+  - osm_id: 1503421409    # West 1st Avenue south carriageway - OSM access=no
+    tags: {access: "yes"}
+    note: "open to cars: the same carriageway as way 1249184750 (979 vehicles a day eastbound in 2022). Decided by Claude, 2026-12-02."
 
 
 
