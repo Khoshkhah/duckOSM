@@ -599,5 +599,6 @@ sensors as NVDB has lanes; the other (site 2941, a ramp) has 1 sensor on 2 lanes
 lanes than OSM): 4617198, 1215360943, 4606485 and 40803004. Ways whose lane count changes along their length
 (for example 205899354: 2, 3 and 4) have no rule. One more way, 93864537 at the north border, has a rule outside this test: NVDB covers
 only 15 % of it, and its two counting points have the 3-sensor pattern (two lanes and the bus lane) of the E18 ways
-before it.
+before it. And way 205899354, the Mörby exit gore northbound (NVDB 4, 3 and 2 along it): 3, the two lanes and
+the bus lane at counting point 2896-2899; the exit lane is on the ramp.
 

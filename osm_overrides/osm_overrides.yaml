@@ -489,6 +489,9 @@ overrides:
   - osm_id: 93864537   # motorway, 785 m (E18 northbound at the north border): OSM 2, NVDB 3 where it has a value
     lanes: 3
     note: "NVDB has a lane_count on 15 % of the way only, 3 on most of it; Trafikverket sensors: 3 at 2967,2968,2969 and 3 at 2970,2971,2972, read 960 + 480 + 60 veh/h: two lanes and the bus lane, as on the E18 ways before it"
+  - osm_id: 205899354  # motorway, 225 m (E18 northbound at the Mörby exit): OSM 2, NVDB 2, 3 and 4 along it
+    lanes: 3
+    note: "the exit gore: NVDB has 4 before the exit lane leaves, then 3, then 2. At counting point 2896-2899 E18 has two lanes (2896, 2897: 420 + 840 veh/h) and the bus lane (2899, 60 veh/h, on E18 before and after); the exit lane (2898) is on the ramp. The next way, 205899346, has 3 from NVDB"
 
 turn_restrictions:
   # --- Tartu ---
