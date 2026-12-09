@@ -493,6 +493,11 @@ overrides:
     lanes: 3
     note: "the exit gore: NVDB has 4 before the exit lane leaves, then 3, then 2. At counting point 2896-2899 E18 has two lanes (2896, 2897: 420 + 840 veh/h) and the bus lane (2899, 60 veh/h, on E18 before and after); the exit lane (2898) is on the ramp. The next way, 205899346, has 3 from NVDB"
 
+  # --- Nacka: Södra länken east of Sicklatunneln (known_osm_issues #28) ---
+  - osm_id: 8018989    # motorway, 234 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way; its chain-mates in Sicklatunneln and Södra länken have 2; Trafikverket site 1154 on it reads the whole two-lane road"
+
 turn_restrictions:
   # --- Tartu ---
   - from_way: 1307524008     # no U-turn onto the opposing Tähe carriageway (known_osm_issues #6)

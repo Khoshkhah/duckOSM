@@ -602,3 +602,18 @@ only 15 % of it, and its two counting points have the 3-sensor pattern (two lane
 before it. And way 205899354, the Mörby exit gore northbound (NVDB 4, 3 and 2 along it): 3, the two lanes and
 the bus lane at counting point 2896-2899; the exit lane is on the ramp.
 
+## 28. Nacka, Södra länken east of Sicklatunneln - one lane where the road has two
+
+| field | value |
+| --- | --- |
+| **Area** | Nacka (Södra länken, eastbound, between Sicklatunneln and Värmdöleden) |
+| **OSM ways** | 8018989 |
+| **Status** | Taken from NVDB (`nvdb.road_network.lane_count` in fetching-sweden-data's `nacka_traffic.duckdb`) by Claude, 2026-12-09; override enabled |
+
+**Symptom.** The way has `lanes=1`. The ways before and after it on the same carriageway have `lanes=2`. NVDB has
+`lane_count` 2 on all of it. A chain takes the smallest lane count of its edges, so sensor-matching read the whole
+Södra länken chain (12 counting points) as a one-lane road: a point with one sensor looked like a full count.
+
+**Fix.** `lanes: 2`. Only this way: the other NVDB differences on Nacka's counted roads (Värmdöleden weave sections,
+3 against 4 and 2 against 3) change no counting point.
+
