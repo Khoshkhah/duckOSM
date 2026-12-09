@@ -579,3 +579,23 @@ as the 2-lane secondary parts of Sveavägen; with 1 lane the tertiary class gave
 **Fix.** `lanes: 2` on both ways. The other 6 short tertiary ways of Sveavägen were not checked (one Street View
 picture showed the bridge of Mäster Samuelsgatan above, not the road).
 
+## 27. Danderyd, E18 and its ramps - lane counts lower or higher than NVDB
+
+| field | value |
+| --- | --- |
+| **Area** | Danderyd (E18 / Norrtäljevägen from Stocksund to Arninge, its ramps, Roslagsvägen at Stocksund) |
+| **OSM ways** | 24 one-way ways, listed in `osm_overrides.yaml` under "Danderyd" |
+| **Status** | Taken from NVDB (`nvdb.road_network.lane_count` in fetching-sweden-data's `danderyd_traffic.duckdb`) by Claude, 2026-12-09, at Kaveh's request; override enabled |
+
+**Symptom.** E18 northbound has a bus lane that OSM does not count: `lanes=2` where the road has 3 (Street View, Kaveh,
+2026-12-09) and `lanes=3` where it has 4. Trafikverket has one sensor per lane, so sensor-matching found one sensor
+more than the edge had lanes at 15 counting points and dropped a busy lane as surplus.
+
+**Fix.** `lanes` = NVDB's `lane_count` on each one-way motorway, trunk or primary way (and their links) where one NVDB
+value covers at least 80 % of the part of the way NVDB has a value for, NVDB covers at least 25 % of the way, and
+the value differs from OSM. Each sample is matched to the closest NVDB segment within 3 m that runs parallel (within
+20°), so a ramp beside the carriageway is not read. Check: on 17 counting points on these ways, 16 have as many
+sensors as NVDB has lanes; the other (site 2941, a ramp) has 1 sensor on 2 lanes. 4 ways go down (NVDB has fewer
+lanes than OSM): 4617198, 1215360943, 4606485 and 40803004. Ways whose lane count changes along their length
+(for example 205899354: 2, 3 and 4) have no rule.
+

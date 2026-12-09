@@ -410,6 +410,83 @@ overrides:
 #   from_way, via_node, to_way  (required, OSM ids) · restriction (no_u_turn|no_left_turn|no_right_turn|
 #   no_straight_on|only_*, default no_u_turn) · note
 # Takes effect on the next driving rebuild (RestrictionProcessor runs it, then the edge graph drops it).
+
+  # --- Danderyd: E18 and its ramps, lane counts from NVDB (known_osm_issues #27) ---
+  # One rule per one-way way where NVDB has one lane_count on >= 80 % of the way it covers and it differs from OSM.
+  # NVDB counts E18's bus lane as a lane; so do the Trafikverket sensors (one per lane).
+  - osm_id: 205899346  # motorway, 811 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 100 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 3 at 2952,2953,2954, 3 at 2955,2956,2957"
+  - osm_id: 23821251   # motorway, 800 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 85 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 3 at 2961,2962,2963, 3 at 2964,2965,2966"
+  - osm_id: 266024775  # motorway, 627 m: OSM 3, NVDB 4
+    lanes: 4
+    note: "NVDB lane_count 4 on 95 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 4 at 2884,2885,2886,2887, 4 at 2876,2877,2878,2879, 4 at 2880,2881,2882,2883"
+  - osm_id: 23343204   # motorway, 546 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 88 % of the way where NVDB has one (94 % of it); Trafikverket sensors: 3 at 2945,2946,2947"
+  - osm_id: 40841986   # motorway, 464 m: OSM 3, NVDB 4
+    lanes: 4
+    note: "NVDB lane_count 4 on 100 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 4 at 2892,2893,2894,2895"
+  - osm_id: 159011779  # motorway, 327 m: OSM 3, NVDB 4
+    lanes: 4
+    note: "NVDB lane_count 4 on 81 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 4 at 2888,2889,2890,2891"
+  - osm_id: 4215424    # motorway, 230 m: OSM 3, NVDB 4
+    lanes: 4
+    note: "NVDB lane_count 4 on 100 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 4 at 2873,2874,2875,3112"
+  - osm_id: 4215422    # motorway, 177 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 100 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 3 at 2942,2943,2944"
+  - osm_id: 321016976  # motorway, 137 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 100 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 3 at 2949,2950,2951"
+  - osm_id: 23821364   # motorway, 106 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 100 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 3 at 2958,2959,2960"
+  - osm_id: 23343205   # motorway, 28 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 159011771  # motorway, 25 m: OSM 3, NVDB 4
+    lanes: 4
+    note: "NVDB lane_count 4 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 4617198    # motorway_link, 192 m: OSM 2, NVDB 1
+    lanes: 1
+    note: "NVDB lane_count 1 on 95 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 1 at 3042"
+  - osm_id: 5104748    # motorway_link, 171 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 1215360943 # motorway_link, 160 m: OSM 2, NVDB 1
+    lanes: 1
+    note: "NVDB lane_count 1 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 1215360944 # motorway_link, 98 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 2 at 2902,2903"
+  - osm_id: 4606471    # motorway_link, 63 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way where NVDB has one (87 % of it)"
+  - osm_id: 5104871    # motorway_link, 53 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 80 % of the way where NVDB has one (100 % of it); Trafikverket sensors: 1 at 2941"
+  - osm_id: 788022976  # motorway_link, 42 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 159011773  # motorway_link, 31 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 159011768  # motorway_link, 26 m: OSM 1, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 4215438    # primary Roslagsvägen, 40 m: OSM 2, NVDB 3
+    lanes: 3
+    note: "NVDB lane_count 3 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 40803004   # trunk, 49 m: OSM 3, NVDB 2
+    lanes: 2
+    note: "NVDB lane_count 2 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 4606485    # trunk_link, 58 m: OSM 2, NVDB 1
+    lanes: 1
+    note: "NVDB lane_count 1 on 100 % of the way where NVDB has one (100 % of it)"
+
 turn_restrictions:
   # --- Tartu ---
   - from_way: 1307524008     # no U-turn onto the opposing Tähe carriageway (known_osm_issues #6)
