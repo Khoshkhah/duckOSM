@@ -486,6 +486,9 @@ overrides:
   - osm_id: 4606485    # trunk_link, 58 m: OSM 2, NVDB 1
     lanes: 1
     note: "NVDB lane_count 1 on 100 % of the way where NVDB has one (100 % of it)"
+  - osm_id: 93864537   # motorway, 785 m (E18 northbound at the north border): OSM 2, NVDB 3 where it has a value
+    lanes: 3
+    note: "NVDB has a lane_count on 15 % of the way only, 3 on most of it; Trafikverket sensors: 3 at 2967,2968,2969 and 3 at 2970,2971,2972, read 960 + 480 + 60 veh/h: two lanes and the bus lane, as on the E18 ways before it"
 
 turn_restrictions:
   # --- Tartu ---
