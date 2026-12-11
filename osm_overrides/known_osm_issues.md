@@ -663,6 +663,11 @@ in: Vasabron northbound. Fredsgatan tube 01182324/2 counts 2.5 to 5 times more p
 01185253/1 on the same days in April 2019.
 
 **Fix.** New way `9000003578201` (tertiary, one-way east, lanes 3): from OSM node `12957251836` (start of way `40859308`) on the
-NVDB vertices to OSM node `1740740220` (start of `9000003678314`). Open: NVDB has the loop north of it (way `40859308`) one-way
-WEST; OSM has it one-way east. Not changed; waits for Kaveh.
+NVDB vertices, through OSM node `12957251850` (start of Vasabron southbound, way `179043386`), to OSM node `1740740220` (start of
+`9000003678314`). Cars can then turn onto Vasabron southbound or go on into Fredsgatan.
+
+**Second fix (Kaveh, 2026-12-10: "9049267163465123854 and 7046726041880640316 are the same road"; yes to both changes).** OSM way
+`40859308` (one-way east) runs about 15 m beside westbound way `176356751` and is a second copy of it; NVDB has only the westbound
+road. `keep_nodes: [12957251836, 12957251835]` keeps its first 13 m (edge `4346854816298192324`) and removes edges
+`9049267163465123854`, `3064587035034282351` and `9174976549612509724`.
 

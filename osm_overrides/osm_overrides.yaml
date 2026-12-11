@@ -348,6 +348,10 @@ overrides:
   - osm_id: 40274443         # cycleway 266272124 -> 180929: keeps its west part, a cycle path only; the east part is new way 9000003678314
     keep_nodes: [266272124, 1740740220]
     note: "the east part, 1740740220 -> 180929, is a car road (NVDB segment 3678314), so it is the new way 9000003678314; the west part (15.5 m, across the southbound Vasabron carriageway) is not in NVDB"
+  # --- Stockholm, Norrmalm: Tegelbacken eastbound loop is a copy of the westbound road (known_osm_issues #29) ---
+  - osm_id: 40859308         # Tegelbacken, one-way east, 12957251836 -> 12957251850: keeps only its first 13 m (edge 4346854816298192324)
+    keep_nodes: [12957251836, 12957251835]
+    note: "the rest (edges 9049267163465123854, 3064587035034282351, 9174976549612509724) is a second copy of westbound way 176356751 (Kaveh, 2026-12-10: 9049267163465123854 and 7046726041880640316 are the same road; NVDB has only the westbound road there). The eastbound traffic uses new way 9000003578201 along the water"
   # --- Stockholm, Norrmalm: one-way streets that OSM has as two-way (known_osm_issues #19-#22) ---
   # `tags`, not `oneway: true`: the tag changes only the cars (walking ignores it); oneway:bicycle=no keeps the OSM state for cyclists, as on Fredsgatan
   - osm_id: 382749409        # Malmtorgsgatan, north part - no oneway tag, lanes 1 each way
@@ -553,6 +557,6 @@ new_ways:
   - id: 9000003578201
     source: nvdb:3577987,3578201,3578200
     nodes: [12957251836, [18.061524, 59.328443], [18.061619, 59.328418], [18.061932, 59.328341], [18.062231, 59.328323],
-            [18.062496, 59.328295], [18.062694, 59.328268], [18.062733, 59.328262], 1740740220]
+            [18.062496, 59.328295], [18.062694, 59.328268], [18.062733, 59.328262], 12957251850, 1740740220]
     tags: {highway: tertiary, oneway: "yes", lanes: "3", name: "Tegelbacken"}
-    note: "NVDB Tegelbacken 3577987, 3578201, 3578200 (prohibited_direction_fwd=-1 on each, drawn west: one-way east), about 100 m along the water. OSM has only cycleway 24488878 there. Kaveh, 2026-12-10: the road is missing in OSM (Esri base map, Google 3D), one-way, 3 lanes. Starts at OSM node 12957251836 (start of way 40859308, where Vasagatan and Tegelbacken come in; 13 m from the NVDB start), ends at OSM node 1740740220 (start of new way 9000003678314, Fredsgatan; 4 m from the NVDB end); the inner points are the NVDB vertices"
+    note: "NVDB Tegelbacken 3577987, 3578201, 3578200 (prohibited_direction_fwd=-1 on each, drawn west: one-way east), about 100 m along the water. OSM has only cycleway 24488878 there. Kaveh, 2026-12-10: the road is missing in OSM (Esri base map, Google 3D), one-way, 3 lanes. Starts at OSM node 12957251836 (start of way 40859308, where Vasagatan and Tegelbacken come in; 13 m from the NVDB start), passes OSM node 12957251850 (start of Vasabron southbound, way 179043386; Kaveh, 2026-12-10) and ends at OSM node 1740740220 (start of new way 9000003678314, Fredsgatan; 4 m from the NVDB end); the inner points are the NVDB vertices"
