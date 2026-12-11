@@ -649,3 +649,20 @@ about 165 veh/h).
 
 **Fix.** `oneway: false` on the three ways: duckOSM adds the east-northeast edges.
 
+## 29. Stockholm, Tegelbacken along the water - a one-way road east that OSM does not have
+
+| field | value |
+| --- | --- |
+| **Area** | Stockholm, Norrmalm (Tegelbacken, from Vasagatan east along the water to the north end of Vasabron) |
+| **NVDB** | `3577987`, `3578201`, `3578200` (Tegelbacken, `prohibited_direction_fwd=-1`, drawn west: one-way east), about 100 m |
+| **OSM** | none; only cycleway `24488878` on this line |
+| **Status** | **CONFIRMED** by Kaveh (Esri base map and Google 3D, 2026-12-10): one-way, 3 lanes; override enabled |
+
+**Symptom.** The Fredsgatan west end (new way `9000003678314`, edges `5303288607804115350`, `7134198027847302787`) had one way
+in: Vasabron northbound. Fredsgatan tube 01182324/2 counts 2.5 to 5 times more per day than the Vasabron northbound tube
+01185253/1 on the same days in April 2019.
+
+**Fix.** New way `9000003578201` (tertiary, one-way east, lanes 3): from OSM node `12957251836` (start of way `40859308`) on the
+NVDB vertices to OSM node `1740740220` (start of `9000003678314`). Open: NVDB has the loop north of it (way `40859308`) one-way
+WEST; OSM has it one-way east. Not changed; waits for Kaveh.
+
