@@ -671,7 +671,3 @@ NVDB vertices, through OSM node `12957251850` (start of Vasabron southbound, way
 road. `keep_nodes: [12957251836, 12957251835]` keeps its first 13 m (edge `4346854816298192324`) and removes edges
 `9049267163465123854`, `3064587035034282351` and `9174976549612509724`.
 
-**Third fix (Kaveh, 2026-12-10: "yes, make it two-way").** Way `1410166383` (edge `5108738944530024002`, beside Vasabron, OSM
-`oneway=yes` north) is two-way. The southbound direction replaces the removed edge `9174976549612509724`. Open: at its south end
-(node `6266984909`) only Vasabron northbound ends, so the southbound direction has no exit yet. Waits for Kaveh.
-

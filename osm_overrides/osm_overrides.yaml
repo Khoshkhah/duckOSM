@@ -352,9 +352,6 @@ overrides:
   - osm_id: 40859308         # Tegelbacken, one-way east, 12957251836 -> 12957251850: keeps only its first 13 m (edge 4346854816298192324)
     keep_nodes: [12957251836, 12957251835]
     note: "the rest (edges 9049267163465123854, 3064587035034282351, 9174976549612509724) is a second copy of westbound way 176356751 (Kaveh, 2026-12-10: 9049267163465123854 and 7046726041880640316 are the same road; NVDB has only the westbound road there). The eastbound traffic uses new way 9000003578201 along the water"
-  - osm_id: 1410166383       # Tegelbacken link beside Vasabron, oneway=yes north (edge 5108738944530024002)
-    oneway: false
-    note: "two-way (Kaveh, 2026-12-10). The southbound direction replaces the removed edge 9174976549612509724. Its south end is node 6266984909, where Vasabron northbound ends: the exit for southbound cars waits for Kaveh (known_osm_issues #29)"
   # --- Stockholm, Norrmalm: one-way streets that OSM has as two-way (known_osm_issues #19-#22) ---
   # `tags`, not `oneway: true`: the tag changes only the cars (walking ignores it); oneway:bicycle=no keeps the OSM state for cyclists, as on Fredsgatan
   - osm_id: 382749409        # Malmtorgsgatan, north part - no oneway tag, lanes 1 each way
