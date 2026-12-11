@@ -617,7 +617,7 @@ Södra länken chain (12 counting points) as a one-lane road: a point with one s
 **Fix.** `lanes: 2`. Only this way: the other NVDB differences on Nacka's counted roads (Värmdöleden weave sections,
 3 against 4 and 2 against 3) change no counting point.
 
-## 27. Stockholm, Malmskillnadsgatan to Brunkebergstorg - one-way, not two-way
+## 29. Stockholm, Malmskillnadsgatan to Brunkebergstorg - one-way, not two-way
 
 | field | value |
 | --- | --- |
@@ -634,7 +634,7 @@ chain (SonoFlow chain 613: Brunkebergstorg east, then Malmskillnadsgatan north) 
 **Fix.** `oneway: true` on the three ways, the direction of the drawing. The reverse edges `6768427057523837110`,
 `8006213334107598962` and `7316337860104110458` go.
 
-## 28. Stockholm, Jakobsgatan (Regeringsgatan to Malmtorgsgatan) - two-way, not one-way
+## 30. Stockholm, Jakobsgatan (Regeringsgatan to Malmtorgsgatan) - two-way, not one-way
 
 | field | value |
 | --- | --- |
@@ -649,7 +649,7 @@ about 165 veh/h).
 
 **Fix.** `oneway: false` on the three ways: duckOSM adds the east-northeast edges.
 
-## 29. Stockholm, Tegelbacken along the water - a one-way road east that OSM does not have
+## 31. Stockholm, Tegelbacken along the water - a one-way road east that OSM does not have
 
 | field | value |
 | --- | --- |
