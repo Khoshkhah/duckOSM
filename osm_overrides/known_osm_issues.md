@@ -634,3 +634,18 @@ chain (SonoFlow chain 613: Brunkebergstorg east, then Malmskillnadsgatan north) 
 **Fix.** `oneway: true` on the three ways, the direction of the drawing. The reverse edges `6768427057523837110`,
 `8006213334107598962` and `7316337860104110458` go.
 
+## 28. Stockholm, Jakobsgatan (Regeringsgatan to Malmtorgsgatan) - two-way, not one-way
+
+| field | value |
+| --- | --- |
+| **Area** | Stockholm, Norrmalm (Jakobsgatan, the 75 m from Regeringsgatan west-southwest to Malmtorgsgatan) |
+| **OSM ways** | `1278724835` (20 m), `1278724834` (24 m), `4695860` (31 m), all `highway=tertiary`, `oneway=yes` west-southwest |
+| **Status** | **CONFIRMED** by Kaveh in Street View (2026-12-10); override enabled |
+
+**Symptom.** OSM has the three ways one-way west-southwest. Kaveh: edge `8588184053767345076` and its chain (SonoFlow
+chain 405, the four edges of these ways) are two-way. Found while checking why the roads around Fredsgatan and
+Rödbodtorget carry more counted traffic (about 600 veh/h out) than their only way in, Vasabron, brings (at most
+about 165 veh/h).
+
+**Fix.** `oneway: false` on the three ways: duckOSM adds the east-northeast edges.
+

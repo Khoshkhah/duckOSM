@@ -326,6 +326,16 @@ overrides:
   - osm_id: 4492357          # Brunkebergstorg, 47 m, no oneway tag
     oneway: true
     note: "one-way west-southwest, the direction of the drawing: no-entry signs with an exception plate at the west end (Kaveh, Street View, 2026-12-10). Removes edge 6768427057523837110"
+  # --- Stockholm, Norrmalm: Jakobsgatan between Regeringsgatan and Malmtorgsgatan is two-way (known_osm_issues #28) ---
+  - osm_id: 1278724835       # Jakobsgatan, 20 m, oneway=yes west-southwest
+    oneway: false
+    note: "two-way (Kaveh, Street View, 2026-12-10): edge 8588184053767345076 and its chain (SonoFlow chain 405)"
+  - osm_id: 1278724834       # Jakobsgatan, 24 m, oneway=yes (edge 8588184053767345076)
+    oneway: false
+    note: "two-way (Kaveh, Street View, 2026-12-10); see 1278724835"
+  - osm_id: 4695860          # Jakobsgatan, 31 m, oneway=yes
+    oneway: false
+    note: "two-way (Kaveh, Street View, 2026-12-10); see 1278724835"
   # --- Stockholm, Norrmalm: Västra Järnvägsgatan is a pedestrian and cycle street (known_osm_issues #25) ---
   - osm_id: 66723857         # Västra Järnvägsgatan, highway=service, no oneway tag: duckOSM made it a two-way car road
     exclude_modes: [driving]
