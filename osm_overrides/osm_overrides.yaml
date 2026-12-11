@@ -351,7 +351,7 @@ overrides:
   # --- Stockholm, Norrmalm: Tegelbacken eastbound loop is a copy of the westbound road (known_osm_issues #29) ---
   - osm_id: 40859308         # Tegelbacken, one-way east, 12957251836 -> 12957251850: keeps only its first 13 m (edge 4346854816298192324)
     keep_nodes: [12957251836, 12957251835]
-    note: "the rest (edges 9049267163465123854, 3064587035034282351, 9174976549612509724) is a second copy of westbound way 176356751 (Kaveh, 2026-12-10: 9049267163465123854 and 7046726041880640316 are the same road; NVDB has only the westbound road there). The eastbound traffic uses new way 9000003578201 along the water"
+    note: "the middle (edges 9049267163465123854, 3064587035034282351) is a second copy of westbound way 176356751 (Kaveh, 2026-12-10: 9049267163465123854 and 7046726041880640316 are the same road; NVDB has only the westbound road there). The eastbound traffic uses new way 9000003578201 along the water. The last part (edge 9174976549612509724, southbound half of the road beside Vasabron) is kept as new way 9000001669029"
   # --- Stockholm, Norrmalm: one-way streets that OSM has as two-way (known_osm_issues #19-#22) ---
   # `tags`, not `oneway: true`: the tag changes only the cars (walking ignores it); oneway:bicycle=no keeps the OSM state for cyclists, as on Fredsgatan
   - osm_id: 382749409        # Malmtorgsgatan, north part - no oneway tag, lanes 1 each way
@@ -553,6 +553,13 @@ new_ways:
             [18.063839, 59.328613], [18.063710, 59.328759], [18.063580, 59.328889], [18.063567, 59.328902], 180933]
     tags: {highway: tertiary, oneway: "yes", lanes: "2", name: "Rödbodtorget"}
     note: "NVDB branch B of Rödbodtorget (tertiary, prohibited_direction_bwd=-1: one-way north), 69 m. Lanes 2: Street View (Kaveh, 2026-11-30). Starts at OSM node 180929 (12.8 m from the NVDB start), ends at OSM node 180933 (1.9 m from the NVDB end); the inner points are the NVDB vertices. Branch A (NVDB 3678311, 3929353, 3678312) is left out: it would cut Tegelbacken edge 4271686175640876552 (Kaveh, 2026-10-20)"
+  # --- Stockholm, Norrmalm: the southbound half of the road beside Vasabron, from the Tegelbacken junction (known_osm_issues #29) ---
+  - id: 9000001669029
+    source: nvdb:1669029 (start at the junction); osm:40859308 (the rest)
+    nodes: [12957251848, 12957251834, 12957251850]
+    tags_from: 40859308
+    tags: {oneway: "yes"}
+    note: "the southbound half (OSM way 40859308, last part, edge 9174976549612509724); the northbound half is way 1410166383 (edge 5108738944530024002), 7 m east. Way 40859308 is cut (keep_nodes), so this part gets its own way and a new start: OSM node 12957251848, the Tegelbacken junction 12 m north, where NVDB 1669029 starts the southbound road. Ends at node 12957251850, the start of Vasabron southbound (Kaveh, 2026-12-10)"
   # --- Stockholm, Norrmalm: Tegelbacken along the water, east to Vasabron and Fredsgatan (known_osm_issues #29) ---
   - id: 9000003578201
     source: nvdb:3577987,3578201,3578200

@@ -669,5 +669,11 @@ NVDB vertices, through OSM node `12957251850` (start of Vasabron southbound, way
 **Second fix (Kaveh, 2026-12-10: "9049267163465123854 and 7046726041880640316 are the same road"; yes to both changes).** OSM way
 `40859308` (one-way east) runs about 15 m beside westbound way `176356751` and is a second copy of it; NVDB has only the westbound
 road. `keep_nodes: [12957251836, 12957251835]` keeps its first 13 m (edge `4346854816298192324`) and removes edges
-`9049267163465123854`, `3064587035034282351` and `9174976549612509724`.
+`9049267163465123854` and `3064587035034282351`.
+
+**Third fix (Kaveh, 2026-12-10: "9174976549612509724 is not another way?!", then yes to the correction).** Edge
+`9174976549612509724` is not part of the copy: it is the southbound half of the road beside Vasabron, 7 m west of the northbound
+half `5108738944530024002` (way `1410166383`, stays one-way north). It is kept as new way `9000001669029` (tags from `40859308`):
+OSM node `12957251848` (the Tegelbacken junction, where NVDB `1669029` starts the southbound road) -> `12957251834` ->
+`12957251850` (start of Vasabron southbound).
 
