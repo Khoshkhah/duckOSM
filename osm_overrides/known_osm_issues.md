@@ -617,3 +617,20 @@ Södra länken chain (12 counting points) as a one-lane road: a point with one s
 **Fix.** `lanes: 2`. Only this way: the other NVDB differences on Nacka's counted roads (Värmdöleden weave sections,
 3 against 4 and 2 against 3) change no counting point.
 
+## 27. Stockholm, Malmskillnadsgatan to Brunkebergstorg - one-way, not two-way
+
+| field | value |
+| --- | --- |
+| **Area** | Stockholm, Norrmalm (Malmskillnadsgatan from Kungsgatan down to Brunkebergstorg, and Brunkebergstorg west to Benny Fredrikssons Torg) |
+| **OSM ways** | `27347968` (Malmskillnadsgatan, 55 m), `382749414` (Malmskillnadsgatan, 5 m), `4492357` (Brunkebergstorg, 47 m), all with no `oneway` tag |
+| **Status** | **CONFIRMED** by Kaveh in Street View (2026-12-10); override enabled |
+
+**Symptom.** The ways of Malmskillnadsgatan before these (`34210635`, `572704118`) are `oneway=yes` south, but the
+last two pieces and Brunkebergstorg have no `oneway` tag, so duckOSM gave them a reverse twin. Street View shows a
+no-entry sign (with an exception plate) on each side of Brunkebergstorg at its west end. Kaveh: the southbound
+direction (edge `5543203290146721322`) and its whole chain are the correct direction. The reverse twins made a
+chain (SonoFlow chain 613: Brunkebergstorg east, then Malmskillnadsgatan north) that ends in a U-turn.
+
+**Fix.** `oneway: true` on the three ways, the direction of the drawing. The reverse edges `6768427057523837110`,
+`8006213334107598962` and `7316337860104110458` go.
+

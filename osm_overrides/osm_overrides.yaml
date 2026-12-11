@@ -316,6 +316,16 @@ overrides:
   - osm_id: 20151422         # Sveavägen, one-way south, 77 m, OSM lanes=1
     lanes: 2
     note: "Street View (Claude, 2026-12-01, at Kaveh's request): the same layout southbound. SonoFlow: counted 511 veh/h, class value 195"
+  # --- Stockholm, Norrmalm: Malmskillnadsgatan down to Brunkebergstorg is one-way (known_osm_issues #27) ---
+  - osm_id: 27347968         # Malmskillnadsgatan, 55 m, no oneway tag; the ways before it (34210635, 572704118) are oneway=yes south
+    oneway: true
+    note: "one-way south, the direction of the drawing (Kaveh, Street View, 2026-12-10). Removes the northbound edge 7316337860104110458"
+  - osm_id: 382749414        # Malmskillnadsgatan, 5 m link to Brunkebergstorg, no oneway tag
+    oneway: true
+    note: "one-way, the direction of the drawing (Kaveh, Street View, 2026-12-10). Removes edge 8006213334107598962"
+  - osm_id: 4492357          # Brunkebergstorg, 47 m, no oneway tag
+    oneway: true
+    note: "one-way west-southwest, the direction of the drawing: no-entry signs with an exception plate at the west end (Kaveh, Street View, 2026-12-10). Removes edge 6768427057523837110"
   # --- Stockholm, Norrmalm: Västra Järnvägsgatan is a pedestrian and cycle street (known_osm_issues #25) ---
   - osm_id: 66723857         # Västra Järnvägsgatan, highway=service, no oneway tag: duckOSM made it a two-way car road
     exclude_modes: [driving]
